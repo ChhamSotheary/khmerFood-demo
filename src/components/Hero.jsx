@@ -88,7 +88,7 @@ export default function Hero({ onSearch, onOrderNow, onExploreMenu }) {
           <div className="hero-image-shell">
             <div className="hero-image-wrapper">
               <img
-                src="/images/foods/beef-lok-lak.jpg"
+                src={`${import.meta.env.BASE_URL}images/foods/beef-lok-lak.jpg`}
                 alt="Beef Lok Lak, a Cambodian stir-fried beef dish served with rice and a fried egg"
                 className="hero-image"
               />

@@ -29,7 +29,10 @@ A premium, responsive restaurant and food ordering platform built with React and
 khmerbite/
 ├── public/
 │   ├── images/
-│   │   └── food/
+│   │   ├── food/
+│   │   │   └── image.png
+│   │   └── foods/
+│   │       └── 12 product images (jpg)
 │   └── favicon.svg
 ├── src/
 │   ├── components/
@@ -187,6 +190,14 @@ The `dist/` folder after `npm run build` can be deployed to any static hosting:
 - GitHub Pages
 - Firebase Hosting
 - AWS S3 + CloudFront
+
+### GitHub Pages
+
+The site is deployed at `https://chhamsotheary.github.io/khmerFood-demo/`.
+
+1. In the repository settings, set Pages Source to `GitHub Actions`.
+2. Push to `main`. The workflow runs `npm ci`, `npm run build`, and deploys `dist/`.
+3. Vite uses `base: '/khmerFood-demo/'`, and the build writes `dist/404.html` plus `dist/.nojekyll` for SPA fallback and Pages compatibility.
 
 ## 📄 License
 

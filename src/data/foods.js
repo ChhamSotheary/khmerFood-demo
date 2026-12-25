@@ -1,3 +1,5 @@
+const foodImage = (file) => `${import.meta.env.BASE_URL}images/foods/${file}`
+
 export const foods = [
   {
     id: 1,
@@ -7,7 +9,7 @@ export const foods = [
     rating: 4.9,
     prepTime: "25 min",
     description: "Tender beef cubes stir-fried with garlic, black pepper, and oyster sauce, served over jasmine rice with a fried egg and fresh vegetables.",
-    image: "/images/foods/beef-lok-lak.jpg",
+    image: foodImage("beef-lok-lak.jpg"),
     ingredients: ["Fresh Beef", "Garlic", "Black Pepper", "Oyster Sauce", "Fresh Vegetables", "Jasmine Rice", "Fried Egg"],
     spiceLevel: "Medium",
     isPopular: true
@@ -20,7 +22,7 @@ export const foods = [
     rating: 4.8,
     prepTime: "20 min",
     description: "Wok-tossed jasmine rice with diced chicken, eggs, carrots, peas, and green onions, seasoned with soy sauce and a hint of sesame oil.",
-    image: "/images/foods/chicken-fried-rice.jpg",
+    image: foodImage("chicken-fried-rice.jpg"),
     ingredients: ["Chicken Breast", "Jasmine Rice", "Eggs", "Carrots", "Peas", "Green Onions", "Soy Sauce", "Sesame Oil"],
     spiceLevel: "Mild",
     isPopular: true
@@ -33,7 +35,7 @@ export const foods = [
     rating: 4.9,
     prepTime: "30 min",
     description: "Traditional Khmer steamed fish curry with coconut milk, lemongrass, turmeric, and kaffir lime leaves, served in a banana leaf bowl.",
-    image: "/images/foods/fish-amok.jpg",
+    image: foodImage("fish-amok.jpg"),
     ingredients: ["Fresh White Fish", "Coconut Milk", "Lemongrass", "Turmeric", "Kaffir Lime Leaves", "Galangal", "Fish Sauce", "Banana Leaf"],
     spiceLevel: "Mild",
     isPopular: true
@@ -46,7 +48,7 @@ export const foods = [
     rating: 4.7,
     prepTime: "25 min",
     description: "Marinated chicken thighs grilled to perfection with Khmer spices, served with pickled vegetables and a tangy dipping sauce.",
-    image: "/images/foods/grilled-chicken.jpg",
+    image: foodImage("grilled-chicken.jpg"),
     ingredients: ["Chicken Thighs", "Lemongrass", "Garlic", "Fish Sauce", "Palm Sugar", "Turmeric", "Pickled Vegetables", "Dipping Sauce"],
     spiceLevel: "Medium",
     isPopular: false
@@ -59,7 +61,7 @@ export const foods = [
     rating: 4.8,
     prepTime: "15 min",
     description: "Rice paper rolls filled with shrimp, pork, fresh herbs, lettuce, and rice vermicelli, served with hoisin-peanut dipping sauce.",
-    image: "/images/foods/fresh-spring-rolls.jpg",
+    image: foodImage("fresh-spring-rolls.jpg"),
     ingredients: ["Rice Paper", "Shrimp", "Pork", "Mint", "Cilantro", "Lettuce", "Rice Vermicelli", "Hoisin Sauce", "Peanuts"],
     spiceLevel: "Mild",
     isPopular: true
@@ -72,7 +74,7 @@ export const foods = [
     rating: 4.6,
     prepTime: "18 min",
     description: "Stir-fried rice noodles with chicken, bean sprouts, chives, and eggs in a savory tamarind sauce, topped with crushed peanuts.",
-    image: "/images/foods/fried-noodles.jpg",
+    image: foodImage("fried-noodles.jpg"),
     ingredients: ["Rice Noodles", "Chicken", "Bean Sprouts", "Chives", "Eggs", "Tamarind Sauce", "Peanuts", "Lime"],
     spiceLevel: "Medium",
     isPopular: false
@@ -85,7 +87,7 @@ export const foods = [
     rating: 4.9,
     prepTime: "5 min",
     description: "Strong dark roast coffee brewed with a traditional phin filter, sweetened with condensed milk, poured over ice.",
-    image: "/images/foods/iced-khmer-coffee.jpg",
+    image: foodImage("iced-khmer-coffee.jpg"),
     ingredients: ["Dark Roast Coffee", "Condensed Milk", "Ice", "Traditional Phin Filter"],
     spiceLevel: "Mild",
     isPopular: true
@@ -98,7 +100,7 @@ export const foods = [
     rating: 4.8,
     prepTime: "10 min",
     description: "Sweet glutinous rice cooked in coconut milk, served with ripe mango slices and drizzled with coconut cream and toasted sesame seeds.",
-    image: "/images/foods/mango-sticky-rice.jpg",
+    image: foodImage("mango-sticky-rice.jpg"),
     ingredients: ["Glutinous Rice", "Coconut Milk", "Ripe Mango", "Coconut Cream", "Palm Sugar", "Sesame Seeds", "Salt"],
     spiceLevel: "Mild",
     isPopular: true
@@ -111,7 +113,7 @@ export const foods = [
     rating: 4.7,
     prepTime: "15 min",
     description: "Seasonal vegetables stir-fried with garlic and oyster sauce, served over jasmine rice with a side of fresh cucumber salad.",
-    image: "/images/foods/fresh-vegetable-bowl.jpg",
+    image: foodImage("fresh-vegetable-bowl.jpg"),
     ingredients: ["Bok Choy", "Carrots", "Bell Peppers", "Broccoli", "Garlic", "Oyster Sauce", "Jasmine Rice", "Cucumber"],
     spiceLevel: "Mild",
     isPopular: false
@@ -124,7 +126,7 @@ export const foods = [
     rating: 4.8,
     prepTime: "25 min",
     description: "Rich beef broth with rice noodles, tender beef slices, bean sprouts, fresh herbs, and a squeeze of lime.",
-    image: "/images/foods/beef-noodle-soup.jpg",
+    image: foodImage("beef-noodle-soup.jpg"),
     ingredients: ["Beef Bones", "Rice Noodles", "Beef Slices", "Bean Sprouts", "Thai Basil", "Cilantro", "Lime", "Fish Sauce"],
     spiceLevel: "Mild",
     isPopular: true
@@ -137,7 +139,7 @@ export const foods = [
     rating: 4.6,
     prepTime: "2 min",
     description: "Fresh young coconut water served chilled in the coconut, nature's perfect electrolyte drink.",
-    image: "/images/foods/coconut-water.jpg",
+    image: foodImage("coconut-water.jpg"),
     ingredients: ["Young Coconut"],
     spiceLevel: "Mild",
     isPopular: false
@@ -150,7 +152,7 @@ export const foods = [
     rating: 4.5,
     prepTime: "12 min",
     description: "Ripe bananas dipped in light rice flour batter, deep-fried until golden, served with palm sugar syrup.",
-    image: "/images/foods/banana-fritters.jpg",
+    image: foodImage("banana-fritters.jpg"),
     ingredients: ["Ripe Bananas", "Rice Flour", "Coconut Milk", "Palm Sugar", "Sesame Seeds", "Oil"],
     spiceLevel: "Mild",
     isPopular: false
