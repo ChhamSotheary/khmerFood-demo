@@ -197,7 +197,7 @@ The site is deployed at `https://chhamsotheary.github.io/khmerFood-demo/`.
 
 1. In the repository settings, set Pages Source to `GitHub Actions`.
 2. Push to `main`. The workflow runs `npm ci`, `npm run build`, and deploys `dist/`.
-3. Vite uses `base: '/khmerFood-demo/'`, and the build writes `dist/404.html` plus `dist/.nojekyll` for SPA fallback and Pages compatibility.
+3. Vite uses `/khmerFood-demo/` for GitHub Pages and `/` on Vercel. The build writes `dist/404.html` plus `dist/.nojekyll` for SPA fallback and Pages compatibility.
 
 ## 📄 License
 
